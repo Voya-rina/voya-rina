@@ -22,6 +22,9 @@ USER = "Voya-rina"
 ROOT = Path(__file__).resolve().parents[2]
 DOTS_DIR = ROOT / "assets" / "dots"
 BADGES_DIR = ROOT / "assets" / "badges"
+CARD_TD_WIDTH = 480
+CARD_SHOT_HEIGHT = 300
+CARD_PLAIN_HEIGHT = 120
 README = ROOT / "README.md"
 
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -242,16 +245,17 @@ def text_width(text: str, size: float) -> float:
 
 
 def badge_svg(label: str, value: str, color: str) -> str:
-    font = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif"
-    size = 10.5
-    w_label = round(text_width(label, size) + 11)
-    w_value = round(text_width(value, size) + 12)
+    font = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif"
+    size = 12.0
+    height = 24
+    w_label = round(text_width(label, size) + 14)
+    w_value = round(text_width(value, size) + 16)
     width = w_label + w_value
     light_tint = blend(color, "#ffffff", 0.14)
     dark_tint = blend(color, "#15171b", 0.14)
     lx = w_label / 2
     vx = w_label + w_value / 2
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" viewBox="0 0 {width} 20" role="img" aria-label="{html.escape(label)} {html.escape(value)}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(label)} {html.escape(value)}">
 <style>
   .bd{{fill:#ffffff}}
   .bo{{fill:none;stroke:#000000;stroke-opacity:.1}}
@@ -268,17 +272,41 @@ def badge_svg(label: str, value: str, color: str) -> str:
     .v{{fill:#f5f5f7}}
   }}
 </style>
-<clipPath id="r"><rect x=".5" y=".5" width="{width - 1}" height="19" rx="4.5"/></clipPath>
-<rect class="bd" x=".5" y=".5" width="{width - 1}" height="19" rx="4.5"/>
+<clipPath id="r"><rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="5.5"/></clipPath>
+<rect class="bd" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="5.5"/>
 <g clip-path="url(#r)">
-  <rect class="lk" x="0" y="0" width="{w_label}" height="20"/>
-  <rect class="lv" x="{w_label}" y="0" width="{w_value}" height="20"/>
+  <rect class="lk" x="0" y="0" width="{w_label}" height="{height}"/>
+  <rect class="lv" x="{w_label}" y="0" width="{w_value}" height="{height}"/>
 </g>
-<rect class="bo" x=".5" y=".5" width="{width - 1}" height="19" rx="4.5"/>
-<text class="k" x="{lx:g}" y="13.6" text-anchor="middle">{html.escape(label)}</text>
-<text class="v" x="{vx:g}" y="13.6" text-anchor="middle">{html.escape(value)}</text>
+<rect class="bo" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="5.5"/>
+<text class="k" x="{lx:g}" y="16.3" text-anchor="middle">{html.escape(label)}</text>
+<text class="v" x="{vx:g}" y="16.3" text-anchor="middle">{html.escape(value)}</text>
 </svg>
 """
+
+
+def pill_svg(text: str) -> str:
+    font = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif"
+    size = 12.0
+    height = 20
+    width = round(text_width(text, size) + 14)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(text)}">
+<style>
+  .bo{{fill:none;stroke:#000000;stroke-opacity:.18}}
+  .t{{font-family:{font};font-size:{size}px;font-weight:500;letter-spacing:.005em;fill:#1d1d1f}}
+  @media (prefers-color-scheme: dark) {{
+    .bo{{stroke:#ffffff;stroke-opacity:.2}}
+    .t{{fill:#f5f5f7}}
+  }}
+</style>
+<rect class="bo" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="5.5"/>
+<text class="t" x="{width / 2:g}" y="14.2" text-anchor="middle">{html.escape(text)}</text>
+</svg>
+"""
+
+
+def spacer_svg() -> str:
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"></svg>\n'
 
 
 def dot_svg(color: str) -> str:
@@ -288,35 +316,37 @@ def dot_svg(color: str) -> str:
     )
 
 
-def cell_html(card: dict, single: bool = False) -> str:
+def card_table(card: dict) -> str:
     name = html.escape(card["name"])
     url = card["url"]
     desc = html.escape(card["desc"])
 
     if card["fork"]:
         upstream, upstream_url = card["fork"]
-        head = (
-            f'<a href="{url}"><strong>{name}</strong></a> &nbsp;│&nbsp; '
-            f"<kbd>upstream</kbd> "
+        title = (
+            f'<a href="{url}">{name}</a> &nbsp;│&nbsp; '
+            f'<img src="assets/pill-upstream.svg" height="20" alt="upstream" align="middle"> '
             f'<a href="{upstream_url}">{html.escape(upstream)}</a>'
         )
     else:
-        head = f'<a href="{url}"><strong>{name}</strong></a>'
+        title = f'<a href="{url}">{name}</a>'
 
-    width = ' width="446"' if single else ' width="50%"'
-    lines = [f"<td{width} valign=\"top\">"]
-    lines.append(f"<p>{head}<br>\n<sub>{desc}</sub></p>")
+    height = CARD_SHOT_HEIGHT if card["shot"] else CARD_PLAIN_HEIGHT
+    lines = ['<table align="left">', "<tr>"]
+    lines.append(f'<td width="{CARD_TD_WIDTH}" height="{height}" valign="top">')
+    lines.append(f"<h3>{title}</h3>")
+    lines.append(f"<p>{desc}</p>")
 
     dot = f"assets/dots/{lang_slug(card['lang'])}.svg"
     badges = []
     for label, value in card["stats"]:
         badge = f"assets/badges/{card['slug']}-{label.lower()}.svg"
         badges.append(
-            f'<img src="{badge}" height="20" alt="{html.escape(label)} {html.escape(value)}" align="middle">'
+            f'<img src="{badge}" height="24" alt="{html.escape(label)} {html.escape(value)}" align="middle">'
         )
     stats_line = (
-        f'<img src="{dot}" width="9" height="9" alt="" align="middle"> '
-        f"<sub>{html.escape(card['lang'])}</sub> &nbsp; " + "&nbsp; ".join(badges)
+        f'<img src="{dot}" width="10" height="10" alt="" align="middle"> '
+        f"{html.escape(card['lang'])} &nbsp; " + "&nbsp; ".join(badges)
     )
     lines.append(f"<p>{stats_line}</p>")
 
@@ -328,17 +358,29 @@ def cell_html(card: dict, single: bool = False) -> str:
             f'alt="{name} 界面截图" width="100%"></picture></a></p>'
         )
     lines.append("</td>")
+    lines.append("</tr>")
+    lines.append("</table>")
     return "\n".join(lines)
 
 
-def render_table(cards: list[dict]) -> str:
-    rows = []
+SPACER = (
+    '<img src="assets/spacer.svg" width="4" height="1" '
+    'align="left" alt="">'
+)
+
+
+def render_cards(cards: list[dict]) -> str:
+    blocks: list[str] = []
     for i in range(0, len(cards), 2):
         pair = cards[i : i + 2]
-        single = len(pair) == 1
-        cells = "\n".join(cell_html(c, single) for c in pair)
-        rows.append(f"<tr>\n{cells}\n</tr>")
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+        blocks.append(card_table(pair[0]))
+        if len(pair) == 2:
+            blocks.append(SPACER)
+            blocks.append(card_table(pair[1]))
+        blocks.append("<br clear=\"all\">")
+        if i + 2 < len(cards):
+            blocks.append("<p>&nbsp;</p>")
+    return "\n".join(blocks)
 
 
 def write_if_changed(path: Path, content: str) -> bool:
@@ -358,9 +400,9 @@ def main() -> None:
     parts = ["<!-- generated by .github/scripts/build_profile.py -->", ""]
     for title, names in SECTIONS:
         cards = [by_name[n] for n in names]
-        parts.append(f'<h4 align="left">{html.escape(title)}</h4>')
+        parts.append(f'<h2 align="left">{html.escape(title)}</h2>')
         parts.append("")
-        parts.append(render_table(cards))
+        parts.append(render_cards(cards))
         parts.append("")
 
     readme = "\n".join(parts).rstrip() + "\n"
@@ -377,6 +419,13 @@ def main() -> None:
             svg = badge_svg(label, value, BADGE_COLORS[label])
             if write_if_changed(badge_path, svg):
                 changed.append(str(badge_path.relative_to(ROOT)))
+
+    pill = ROOT / "assets" / "pill-upstream.svg"
+    if write_if_changed(pill, pill_svg("upstream")):
+        changed.append(str(pill.relative_to(ROOT)))
+    spacer = ROOT / "assets" / "spacer.svg"
+    if write_if_changed(spacer, spacer_svg()):
+        changed.append(str(spacer.relative_to(ROOT)))
 
     if changed:
         print("更新：" + ", ".join(changed))

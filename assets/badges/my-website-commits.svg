@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="75" height="20" viewBox="0 0 75 20" role="img" aria-label="commits 15">
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="24" viewBox="0 0 90 24" role="img" aria-label="commits 15">
 <style>
   .bd{fill:#ffffff}
   .bo{fill:none;stroke:#000000;stroke-opacity:.1}
   .lk{fill:#ededf0}
   .lv{fill:#ddeafa}
-  .k{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;font-size:10.5px;font-weight:500;letter-spacing:.01em;fill:#86868b}
-  .v{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.01em;fill:#1d1d1f}
+  .k{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12.0px;font-weight:500;letter-spacing:.01em;fill:#86868b}
+  .v{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12.0px;font-weight:600;letter-spacing:.01em;fill:#1d1d1f}
   @media (prefers-color-scheme: dark) {
     .bd{fill:#15171b}
     .bo{stroke:#ffffff;stroke-opacity:.09}
@@ -15,13 +15,13 @@
     .v{fill:#f5f5f7}
   }
 </style>
-<clipPath id="r"><rect x=".5" y=".5" width="74" height="19" rx="4.5"/></clipPath>
-<rect class="bd" x=".5" y=".5" width="74" height="19" rx="4.5"/>
+<clipPath id="r"><rect x=".5" y=".5" width="89" height="23" rx="5.5"/></clipPath>
+<rect class="bd" x=".5" y=".5" width="89" height="23" rx="5.5"/>
 <g clip-path="url(#r)">
-  <rect class="lk" x="0" y="0" width="54" height="20"/>
-  <rect class="lv" x="54" y="0" width="21" height="20"/>
+  <rect class="lk" x="0" y="0" width="63" height="24"/>
+  <rect class="lv" x="63" y="0" width="27" height="24"/>
 </g>
-<rect class="bo" x=".5" y=".5" width="74" height="19" rx="4.5"/>
-<text class="k" x="27" y="13.6" text-anchor="middle">commits</text>
-<text class="v" x="64.5" y="13.6" text-anchor="middle">15</text>
+<rect class="bo" x=".5" y=".5" width="89" height="23" rx="5.5"/>
+<text class="k" x="31.5" y="16.3" text-anchor="middle">commits</text>
+<text class="v" x="76.5" y="16.3" text-anchor="middle">15</text>
 </svg>
