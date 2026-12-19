@@ -309,11 +309,26 @@ def spacer_svg() -> str:
     return '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"></svg>\n'
 
 
-def dot_svg(color: str) -> str:
-    return (
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12">'
-        f'<circle cx="6" cy="6" r="6" fill="{color}"/></svg>\n'
-    )
+def lang_svg(lang: str, color: str) -> str:
+    font = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif"
+    size = 12.0
+    height = 24
+    gap = 6.0
+    width = round(12 + gap + text_width(lang, size) + 2)
+    tx = 12 + gap
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(lang)}">
+<style>
+  .o{{fill:{color};stroke:#000000;stroke-opacity:.14;stroke-width:1}}
+  .t{{font-family:{font};font-size:{size}px;font-weight:400;letter-spacing:.005em;fill:#59636e}}
+  @media (prefers-color-scheme: dark) {{
+    .o{{stroke:#ffffff;stroke-opacity:.18}}
+    .t{{fill:#9198a1}}
+  }}
+</style>
+<circle class="o" cx="6" cy="12" r="5.5"/>
+<text class="t" x="{tx:g}" y="16.3" text-anchor="start">{html.escape(lang)}</text>
+</svg>
+"""
 
 
 def card_table(card: dict) -> str:
@@ -345,8 +360,8 @@ def card_table(card: dict) -> str:
             f'<img src="{badge}" height="24" alt="{html.escape(label)} {html.escape(value)}" align="middle">'
         )
     stats_line = (
-        f'<img src="{dot}" width="10" height="10" alt="" align="middle"> '
-        f"{html.escape(card['lang'])} &nbsp; " + "&nbsp; ".join(badges)
+        f'<img src="{dot}" height="24" alt="{html.escape(card["lang"])}" align="middle"> &nbsp; '
+        + "&nbsp; ".join(badges)
     )
     lines.append(f"<p>{stats_line}</p>")
 
@@ -410,7 +425,7 @@ def main() -> None:
 
     for card in by_name.values():
         dot_path = DOTS_DIR / f"{lang_slug(card['lang'])}.svg"
-        if write_if_changed(dot_path, dot_svg(card["lang_color"])):
+        if write_if_changed(dot_path, lang_svg(card["lang"], card["lang_color"])):
             changed.append(str(dot_path.relative_to(ROOT)))
         for label, value in card["stats"]:
             badge_path = BADGES_DIR / f"{card['slug']}-{label.lower()}.svg"

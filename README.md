@@ -7,7 +7,7 @@
 <td width="408" height="348" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/CaliEdu">CaliEdu</a></strong></p>
 <p>一个 AI 学习助手与面向编程自学的 Android Markdown 阅读器</p>
-<p><img src="assets/dots/kotlin.svg" width="10" height="10" alt="" align="middle"> Kotlin &nbsp; <img src="assets/badges/caliedu-commits.svg" height="24" alt="commits 44" align="middle">&nbsp; <img src="assets/badges/caliedu-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/caliedu-commits.svg" height="24" alt="commits 44" align="middle">&nbsp; <img src="assets/badges/caliedu-stars.svg" height="24" alt="stars 0" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/CaliEdu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/caliedu-dark.jpg"><img src="assets/shots/caliedu-light.jpg" alt="CaliEdu 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
@@ -18,7 +18,7 @@
 <td width="408" height="348" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/ticket-request">ticket-request</a></strong></p>
 <p>12306 列车运行图工具：输入任意区间，按通道生成时刻轴、站点轴、车次线，支持票价余票经停站与中转。</p>
-<p><img src="assets/dots/html.svg" width="10" height="10" alt="" align="middle"> HTML &nbsp; <img src="assets/badges/ticket-request-commits.svg" height="24" alt="commits 32" align="middle">&nbsp; <img src="assets/badges/ticket-request-stars.svg" height="24" alt="stars 2" align="middle"></p>
+<p><img src="assets/dots/html.svg" height="24" alt="HTML" align="middle"> &nbsp; <img src="assets/badges/ticket-request-commits.svg" height="24" alt="commits 32" align="middle">&nbsp; <img src="assets/badges/ticket-request-stars.svg" height="24" alt="stars 2" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/ticket-request"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/ticket-dark.jpg"><img src="assets/shots/ticket-light.jpg" alt="ticket-request 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
@@ -29,7 +29,7 @@
 <td width="408" height="150" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/my-website">my-website</a></strong></p>
 <p>个人简介网站</p>
-<p><img src="assets/dots/css.svg" width="10" height="10" alt="" align="middle"> CSS &nbsp; <img src="assets/badges/my-website-commits.svg" height="24" alt="commits 15" align="middle">&nbsp; <img src="assets/badges/my-website-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><img src="assets/dots/css.svg" height="24" alt="CSS" align="middle"> &nbsp; <img src="assets/badges/my-website-commits.svg" height="24" alt="commits 15" align="middle">&nbsp; <img src="assets/badges/my-website-stars.svg" height="24" alt="stars 0" align="middle"></p>
 </td>
 </tr>
 </table>
@@ -42,7 +42,7 @@
 <td width="408" height="348" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/ZZUPocket">ZZUPocket</a></strong> &nbsp;│&nbsp; <img src="assets/pill-upstream.svg" height="20" alt="upstream" align="middle"> <a href="https://github.com/3beuml/ZZUPocket">3beuml/ZZUPocket</a></p>
 <p>a dev repo for ZZUPocket</p>
-<p><img src="assets/dots/kotlin.svg" width="10" height="10" alt="" align="middle"> Kotlin &nbsp; <img src="assets/badges/zzupocket-commits.svg" height="24" alt="commits 10" align="middle">&nbsp; <img src="assets/badges/zzupocket-prs.svg" height="24" alt="PRs 5" align="middle">&nbsp; <img src="assets/badges/zzupocket-upstream.svg" height="24" alt="upstream 94 stars" align="middle"></p>
+<p><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/zzupocket-commits.svg" height="24" alt="commits 10" align="middle">&nbsp; <img src="assets/badges/zzupocket-prs.svg" height="24" alt="PRs 5" align="middle">&nbsp; <img src="assets/badges/zzupocket-upstream.svg" height="24" alt="upstream 94 stars" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/ZZUPocket"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/zzupocket-dark.jpg"><img src="assets/shots/zzupocket-light.jpg" alt="ZZUPocket 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
@@ -56,7 +56,7 @@
 <td width="408" height="150" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/docs">docs</a></strong></p>
 <p>各种编程教程的markdown。推荐搭配 CaliEdu 阅读。</p>
-<p><img src="assets/dots/markdown.svg" width="10" height="10" alt="" align="middle"> Markdown &nbsp; <img src="assets/badges/docs-commits.svg" height="24" alt="commits 2" align="middle">&nbsp; <img src="assets/badges/docs-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/docs-commits.svg" height="24" alt="commits 2" align="middle">&nbsp; <img src="assets/badges/docs-stars.svg" height="24" alt="stars 0" align="middle"></p>
 </td>
 </tr>
 </table>
@@ -66,7 +66,7 @@
 <td width="408" height="150" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/the-history-of-human-thought">the-history-of-human-thought</a></strong></p>
 <p>书籍《人类思想演化史》的md版本仓库，用于日常同步和版本管理；目前暂未编写完</p>
-<p><img src="assets/dots/markdown.svg" width="10" height="10" alt="" align="middle"> Markdown &nbsp; <img src="assets/badges/the-history-of-human-thought-commits.svg" height="24" alt="commits 1" align="middle">&nbsp; <img src="assets/badges/the-history-of-human-thought-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/the-history-of-human-thought-commits.svg" height="24" alt="commits 1" align="middle">&nbsp; <img src="assets/badges/the-history-of-human-thought-stars.svg" height="24" alt="stars 0" align="middle"></p>
 </td>
 </tr>
 </table>
