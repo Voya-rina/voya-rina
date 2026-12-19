@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DOTS_DIR = ROOT / "assets" / "dots"
 BADGES_DIR = ROOT / "assets" / "badges"
 CARD_TD_WIDTH = 408
+GAP_HEIGHT = 28
 README = ROOT / "README.md"
 
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -307,6 +308,10 @@ def spacer_svg() -> str:
     return '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"></svg>\n'
 
 
+def gap_svg() -> str:
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1" height="{GAP_HEIGHT}"></svg>\n'
+
+
 def lang_svg(lang: str, color: str) -> str:
     font = "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif"
     size = 12.0
@@ -358,7 +363,8 @@ def card_table(card: dict) -> str:
         f'<img src="{dot}" height="24" alt="{html.escape(card["lang"])}" align="middle"> &nbsp; '
         + "&nbsp; ".join(badges)
     )
-    lines.append(f"<p>{title}<br>{desc}<br>{stats_line}</p>")
+    gap = f'<img src="assets/gap.svg" width="1" height="{GAP_HEIGHT}" alt="" align="top">'
+    lines.append(f"<p>{title}{gap}<br>{desc}{gap}<br>{stats_line}</p>")
 
     shot = card["shot"]
     if shot:
@@ -434,6 +440,9 @@ def main() -> None:
     spacer = ROOT / "assets" / "spacer.svg"
     if write_if_changed(spacer, spacer_svg()):
         changed.append(str(spacer.relative_to(ROOT)))
+    gap = ROOT / "assets" / "gap.svg"
+    if write_if_changed(gap, gap_svg()):
+        changed.append(str(gap.relative_to(ROOT)))
 
     if changed:
         print("更新：" + ", ".join(changed))
