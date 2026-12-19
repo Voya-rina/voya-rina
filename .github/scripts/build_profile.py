@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DOTS_DIR = ROOT / "assets" / "dots"
 BADGES_DIR = ROOT / "assets" / "badges"
 CARD_TD_WIDTH = 408
-GAP_HEIGHT = 28
+GAP_HEIGHT = 34
 README = ROOT / "README.md"
 
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")

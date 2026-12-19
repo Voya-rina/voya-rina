@@ -2,8 +2,8 @@ name: Update profile cards
 
 on:
   schedule:
-    # 每天 UTC 00:17 = 北京时间 08:17
-    - cron: "17 0 * * *"
+    # 每天 UTC 00:37 = 北京时间 08:37
+    - cron: "37 0 * * *"
   workflow_dispatch:
   push:
     branches: [main]
