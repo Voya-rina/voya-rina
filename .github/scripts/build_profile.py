@@ -22,9 +22,9 @@ USER = "Voya-rina"
 ROOT = Path(__file__).resolve().parents[2]
 DOTS_DIR = ROOT / "assets" / "dots"
 BADGES_DIR = ROOT / "assets" / "badges"
-CARD_TD_WIDTH = 480
-CARD_SHOT_HEIGHT = 300
-CARD_PLAIN_HEIGHT = 120
+CARD_TD_WIDTH = 408
+CARD_SHOT_HEIGHT = 372
+CARD_PLAIN_HEIGHT = 172
 README = ROOT / "README.md"
 
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -378,8 +378,6 @@ def render_cards(cards: list[dict]) -> str:
             blocks.append(SPACER)
             blocks.append(card_table(pair[1]))
         blocks.append("<br clear=\"all\">")
-        if i + 2 < len(cards):
-            blocks.append("<p>&nbsp;</p>")
     return "\n".join(blocks)
 
 
