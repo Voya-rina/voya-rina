@@ -189,7 +189,7 @@ def collect(name: str) -> dict:
         stats = [
             ("commits", str(fork_commit_count(full_name))),
             ("PRs", str(upstream_pr_count(upstream))),
-            ("upstream", f"{fmt_number(upstream_stars)} stars"),
+            ("upstream", f"★ {fmt_number(upstream_stars)}"),
         ]
         fork = (upstream, f"https://github.com/{upstream}")
     else:
@@ -224,7 +224,7 @@ def text_width(text: str, size: float) -> float:
     wide = set("mwMW@")
     total = 0.0
     for ch in text:
-        if ord(ch) > 0x2E7F:
+        if ch in "★☆✦✓✔" or ord(ch) > 0x2E7F:
             factor = 1.0
         elif ch in narrow:
             factor = 0.3

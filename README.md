@@ -42,7 +42,7 @@
 <td width="408" valign="top">
 <p><strong><a href="https://github.com/Voya-rina/ZZUPocket">ZZUPocket</a></strong> &nbsp;│&nbsp; <img src="assets/pill-upstream.svg" height="20" alt="upstream" align="texttop"> <a href="https://github.com/3beuml/ZZUPocket">3beuml/ZZUPocket</a></p>
 <p>a dev repo for ZZUPocket</p>
-<p><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/zzupocket-commits.svg" height="24" alt="commits 10" align="middle">&nbsp; <img src="assets/badges/zzupocket-prs.svg" height="24" alt="PRs 5" align="middle">&nbsp; <img src="assets/badges/zzupocket-upstream.svg" height="24" alt="upstream 94 stars" align="middle"></p>
+<p><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/zzupocket-commits.svg" height="24" alt="commits 10" align="middle">&nbsp; <img src="assets/badges/zzupocket-prs.svg" height="24" alt="PRs 5" align="middle">&nbsp; <img src="assets/badges/zzupocket-upstream.svg" height="24" alt="upstream ★ 94" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/ZZUPocket"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/zzupocket-dark.jpg"><img src="assets/shots/zzupocket-light.jpg" alt="ZZUPocket 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
