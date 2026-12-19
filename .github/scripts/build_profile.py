@@ -29,9 +29,9 @@ README = ROOT / "README.md"
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 
 SECTIONS = [
-    ("Active repo", ["CaliEdu", "ticket-request", "my-website"]),
-    ("Forked repo", ["ZZUPocket"]),
-    ("Docs & books", ["docs", "the-history-of-human-thought"]),
+    ("Active repositories", ["CaliEdu", "ticket-request", "my-website"]),
+    ("Forked repositories", ["ZZUPocket"]),
+    ("Docs & Books", ["docs", "the-history-of-human-thought"]),
 ]
 
 SLUGS = {
