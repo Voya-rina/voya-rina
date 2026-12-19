@@ -346,8 +346,6 @@ def card_table(card: dict) -> str:
 
     lines = ['<table align="left">', "<tr>"]
     lines.append(f'<td width="{CARD_TD_WIDTH}" valign="top">')
-    lines.append(f"<p>{title}</p>")
-    lines.append(f"<p>{desc}</p>")
 
     dot = f"assets/dots/{lang_slug(card['lang'])}.svg"
     badges = []
@@ -360,7 +358,7 @@ def card_table(card: dict) -> str:
         f'<img src="{dot}" height="24" alt="{html.escape(card["lang"])}" align="middle"> &nbsp; '
         + "&nbsp; ".join(badges)
     )
-    lines.append(f"<p>{stats_line}</p>")
+    lines.append(f"<p>{title}<br>{desc}<br>{stats_line}</p>")
 
     shot = card["shot"]
     if shot:
