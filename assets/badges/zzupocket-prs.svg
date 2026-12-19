@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="59" height="24" viewBox="0 0 59 24" role="img" aria-label="PRs 5">
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="24" viewBox="0 0 59 24" role="img" aria-label="PRs 6">
 <style>
   .bd{fill:#ffffff}
   .bo{fill:none;stroke:#000000;stroke-opacity:.1}
@@ -23,5 +23,5 @@
 </g>
 <rect class="bo" x=".5" y=".5" width="58" height="23" rx="5.5"/>
 <text class="k" x="18" y="16.3" text-anchor="middle">PRs</text>
-<text class="v" x="47.5" y="16.3" text-anchor="middle">5</text>
+<text class="v" x="47.5" y="16.3" text-anchor="middle">6</text>
 </svg>
