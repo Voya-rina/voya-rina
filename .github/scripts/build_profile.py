@@ -23,8 +23,8 @@ ROOT = Path(__file__).resolve().parents[2]
 DOTS_DIR = ROOT / "assets" / "dots"
 BADGES_DIR = ROOT / "assets" / "badges"
 CARD_TD_WIDTH = 408
-CARD_SHOT_HEIGHT = 372
-CARD_PLAIN_HEIGHT = 172
+CARD_SHOT_HEIGHT = 348
+CARD_PLAIN_HEIGHT = 150
 README = ROOT / "README.md"
 
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -324,17 +324,17 @@ def card_table(card: dict) -> str:
     if card["fork"]:
         upstream, upstream_url = card["fork"]
         title = (
-            f'<a href="{url}">{name}</a> &nbsp;│&nbsp; '
+            f'<strong><a href="{url}">{name}</a></strong> &nbsp;│&nbsp; '
             f'<img src="assets/pill-upstream.svg" height="20" alt="upstream" align="middle"> '
             f'<a href="{upstream_url}">{html.escape(upstream)}</a>'
         )
     else:
-        title = f'<a href="{url}">{name}</a>'
+        title = f'<strong><a href="{url}">{name}</a></strong>'
 
     height = CARD_SHOT_HEIGHT if card["shot"] else CARD_PLAIN_HEIGHT
     lines = ['<table align="left">', "<tr>"]
     lines.append(f'<td width="{CARD_TD_WIDTH}" height="{height}" valign="top">')
-    lines.append(f"<h3>{title}</h3>")
+    lines.append(f"<p>{title}</p>")
     lines.append(f"<p>{desc}</p>")
 
     dot = f"assets/dots/{lang_slug(card['lang'])}.svg"
