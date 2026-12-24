@@ -46,7 +46,7 @@
 <table align="left">
 <tr>
 <td width="408" valign="top">
-<p><strong><a href="https://github.com/Voya-rina/docs">docs</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>各种编程教程的markdown。推荐搭配 CaliEdu 阅读。<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/docs-commits.svg" height="24" alt="commits 5" align="middle">&nbsp; <img src="assets/badges/docs-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><strong><a href="https://github.com/Voya-rina/docs">docs</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>各种编程教程的markdown。推荐搭配 CaliEdu 阅读。<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/docs-commits.svg" height="24" alt="commits 6" align="middle">&nbsp; <img src="assets/badges/docs-stars.svg" height="24" alt="stars 0" align="middle"></p>
 </td>
 </tr>
 </table>
