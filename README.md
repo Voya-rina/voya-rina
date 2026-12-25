@@ -5,7 +5,7 @@
 <table align="left">
 <tr>
 <td width="408" valign="top">
-<p><strong><a href="https://github.com/Voya-rina/CaliEdu">CaliEdu</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>一个 Android 拆题讲义 AI 学习助手，内置 Markdown 阅读与 CSV 刷题，编程自学体验优化<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/caliedu-commits.svg" height="24" alt="commits 49" align="middle">&nbsp; <img src="assets/badges/caliedu-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><strong><a href="https://github.com/Voya-rina/CaliEdu">CaliEdu</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>一个 Android 拆题讲义 AI 学习助手，内置 Markdown 阅读与 CSV 刷题，编程自学体验优化<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/caliedu-commits.svg" height="24" alt="commits 53" align="middle">&nbsp; <img src="assets/badges/caliedu-stars.svg" height="24" alt="stars 0" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/CaliEdu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/caliedu-dark.jpg"><img src="assets/shots/caliedu-light.jpg" alt="CaliEdu 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
@@ -34,7 +34,7 @@
 <table align="left">
 <tr>
 <td width="408" valign="top">
-<p><strong><a href="https://github.com/Voya-rina/ZZUPocket">ZZUPocket</a></strong> &nbsp;│&nbsp; <img src="assets/pill-upstream.svg" height="20" alt="upstream" align="texttop"> <a href="https://github.com/3beuml/ZZUPocket">3beuml/ZZUPocket</a><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>a dev repo for ZZUPocket<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/zzupocket-commits.svg" height="24" alt="commits 12" align="middle">&nbsp; <img src="assets/badges/zzupocket-prs.svg" height="24" alt="PRs 6" align="middle">&nbsp; <img src="assets/badges/zzupocket-upstream.svg" height="24" alt="upstream ★ 94" align="middle"></p>
+<p><strong><a href="https://github.com/Voya-rina/ZZUPocket">ZZUPocket</a></strong> &nbsp;│&nbsp; <img src="assets/pill-upstream.svg" height="20" alt="upstream" align="texttop"> <a href="https://github.com/3beuml/ZZUPocket">3beuml/ZZUPocket</a><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>a dev repo for ZZUPocket<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/zzupocket-commits.svg" height="24" alt="commits 12" align="middle">&nbsp; <img src="assets/badges/zzupocket-prs.svg" height="24" alt="PRs 6" align="middle">&nbsp; <img src="assets/badges/zzupocket-upstream.svg" height="24" alt="upstream ★ 95" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/ZZUPocket"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/zzupocket-dark.jpg"><img src="assets/shots/zzupocket-light.jpg" alt="ZZUPocket 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
