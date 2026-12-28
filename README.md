@@ -5,7 +5,7 @@
 <table align="left">
 <tr>
 <td width="408" valign="top">
-<p><strong><a href="https://github.com/Voya-rina/CaliEdu">CaliEdu</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>一个 Android 拆题讲义 AI 学习助手，内置 Markdown 阅读与 CSV 刷题，编程自学体验优化<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/caliedu-commits.svg" height="24" alt="commits 53" align="middle">&nbsp; <img src="assets/badges/caliedu-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><strong><a href="https://github.com/Voya-rina/CaliEdu">CaliEdu</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>一个 Android 拆题讲义 AI 学习助手，内置 Markdown 阅读与 CSV 刷题，编程自学体验优化<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/kotlin.svg" height="24" alt="Kotlin" align="middle"> &nbsp; <img src="assets/badges/caliedu-commits.svg" height="24" alt="commits 55" align="middle">&nbsp; <img src="assets/badges/caliedu-stars.svg" height="24" alt="stars 0" align="middle"></p>
 <p><a href="https://github.com/Voya-rina/CaliEdu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/caliedu-dark.jpg"><img src="assets/shots/caliedu-light.jpg" alt="CaliEdu 界面截图" width="100%"></picture></a></p>
 </td>
 </tr>
@@ -46,7 +46,7 @@
 <table align="left">
 <tr>
 <td width="408" valign="top">
-<p><strong><a href="https://github.com/Voya-rina/docs">docs</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>各种编程教程的markdown。推荐搭配 CaliEdu 阅读。<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/docs-commits.svg" height="24" alt="commits 6" align="middle">&nbsp; <img src="assets/badges/docs-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><strong><a href="https://github.com/Voya-rina/docs">docs</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>各种编程教程的markdown。推荐搭配 CaliEdu 阅读。<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/docs-commits.svg" height="24" alt="commits 9" align="middle">&nbsp; <img src="assets/badges/docs-stars.svg" height="24" alt="stars 0" align="middle"></p>
 </td>
 </tr>
 </table>
@@ -54,7 +54,7 @@
 <table align="left">
 <tr>
 <td width="408" valign="top">
-<p><strong><a href="https://github.com/Voya-rina/the-history-of-human-thought">the-history-of-human-thought</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>书籍《人类思想演化史》的md版本仓库，用于日常同步和版本管理；目前暂未编写完<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/the-history-of-human-thought-commits.svg" height="24" alt="commits 1" align="middle">&nbsp; <img src="assets/badges/the-history-of-human-thought-stars.svg" height="24" alt="stars 0" align="middle"></p>
+<p><strong><a href="https://github.com/Voya-rina/the-history-of-human-thought">the-history-of-human-thought</a></strong><img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br>书籍《人类思想演化史》的md版本仓库，用于日常同步和版本管理；目前暂未编写完<img src="assets/gap.svg" width="1" height="34" alt="" align="top"><br><img src="assets/dots/markdown.svg" height="24" alt="Markdown" align="middle"> &nbsp; <img src="assets/badges/the-history-of-human-thought-commits.svg" height="24" alt="commits 2" align="middle">&nbsp; <img src="assets/badges/the-history-of-human-thought-stars.svg" height="24" alt="stars 0" align="middle"></p>
 </td>
 </tr>
 </table>
